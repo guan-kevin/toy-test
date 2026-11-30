@@ -9,7 +9,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
+import org.junit.FixMethodOrder;
 import org.junit.Test;
+import org.junit.runners.MethodSorters;
 
 import com.github.davidmoten.rtree.Entry;
 import com.github.davidmoten.rtree.GreekEarthquakes;
@@ -23,6 +25,7 @@ import com.github.davidmoten.rtree.geometry.Point;
 import rx.Observable;
 import rx.functions.Func1;
 
+@FixMethodOrder(MethodSorters.NAME_ASCENDING)
 public class SerializerFlatBuffersTest {
 
     private static final byte[] EMPTY = new byte[] {};
@@ -43,7 +46,7 @@ public class SerializerFlatBuffersTest {
     }
 
     @Test
-    public void testSerializeRoundTripToFlatBuffersSingleArrayBackpressureHelper() throws Exception {
+    public void test0SerializeRoundTripToFlatBuffersSingleArrayBackpressure() throws Exception {
         roundTrip(InternalStructure.SINGLE_ARRAY, true,
                 GreekEarthquakes.entries(Precision.SINGLE).take(11), 0);
     }
@@ -54,7 +57,7 @@ public class SerializerFlatBuffersTest {
     }
 
     @Test
-    public void testSerializeSmallRoundTripToDefaultStructureBackpressure() throws Exception {
+    public void test0SerializeSmallRoundTripToDefaultStructureBackpressure() throws Exception {
         roundTrip(InternalStructure.DEFAULT, true,
                 GreekEarthquakes.entries(Precision.SINGLE).take(1024), 1);
     }
