@@ -584,7 +584,20 @@ public class RTreeTest {
 
     @Test
     public void testVisualizerWithGreekData() {
-        List<Entry<Object, Point>> entries = GreekEarthquakes.entriesList(Precision.DOUBLE);
+        visualizeGreekData(GreekEarthquakes.entriesList(Precision.DOUBLE), 2000, 22,
+                "target/greek.png", "target/greek2.png", "target/greek3.png");
+    }
+
+    @Test
+    public void testVisualizerWithGreekDataClone() {
+        List<Entry<Object, Point>> entries = GreekEarthquakes.entries(Precision.DOUBLE)
+                .take(1024).toList().toBlocking().single();
+        visualizeGreekData(entries, 256, 1, "target/greek-small.png", "target/greek2-small.png",
+                "target/greek3-small.png");
+    }
+
+    private static void visualizeGreekData(List<Entry<Object, Point>> entries, int imageSize,
+            int expectedMatches, String flatBuffersFile, String starFile, String bulkLoadedFile) {
         int maxChildren = 8;
         RTree<Object, Point> tree = RTree.maxChildren(maxChildren)
                 .factory(new FactoryFlatBuffers<Object, Geometry>(new Func1<Object, byte[]>() {
@@ -598,20 +611,20 @@ public class RTreeTest {
                         return new String(t);
                     }
                 })).<Object, Point>create().add(entries);
-        tree.visualize(2000, 2000).save("target/greek.png");
+        tree.visualize(imageSize, imageSize).save(flatBuffersFile);
 
         // do search
         int found = tree.search(Geometries.rectangle(40, 27.0, 40.5, 27.5)).count().toBlocking()
                 .single();
         System.out.println("found=" + found);
-        assertEquals(22, found);
+        assertEquals(expectedMatches, found);
 
         RTree<Object, Point> tree2 = RTree.maxChildren(maxChildren).star().<Object, Point>create()
                 .add(entries);
-        tree2.visualize(2000, 2000).save("target/greek2.png");
+        tree2.visualize(imageSize, imageSize).save(starFile);
 
         RTree<Object, Point> tree3 = RTree.maxChildren(maxChildren).create(entries);
-        tree3.visualize(2000, 2000).save("target/greek3.png");
+        tree3.visualize(imageSize, imageSize).save(bulkLoadedFile);
     }
 
     @Test
