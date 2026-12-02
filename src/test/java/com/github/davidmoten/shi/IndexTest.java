@@ -14,6 +14,7 @@ import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.io.UncheckedIOException;
+import java.lang.reflect.Constructor;
 import java.net.MalformedURLException;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
@@ -32,14 +33,18 @@ import java.util.function.Function;
 import org.davidmoten.hilbert.Range;
 import org.davidmoten.hilbert.Ranges;
 import org.davidmoten.hilbert.SmallHilbertCurve;
+import org.junit.FixMethodOrder;
 import org.junit.Test;
+import org.junit.runners.MethodSorters;
 
 import com.github.davidmoten.bigsorter.Reader;
 import com.github.davidmoten.bigsorter.Serializer;
 import com.github.davidmoten.guavamini.Lists;
 
 import io.reactivex.Flowable;
+import io.reactivex.schedulers.Schedulers;
 
+@FixMethodOrder(MethodSorters.NAME_ASCENDING)
 public class IndexTest {
 
     private static final String BAD_URL = "zzzz@@";
@@ -613,24 +618,27 @@ public class IndexTest {
     }
     
     @Test
-    public void testSearchAdvancedWithStats() throws IOException {
-        Index<byte[]> index = createIndex();
+    public void testSearchAdvancedWithStats() throws IOException { // expensive
+        Index<byte[]> index = createIndex(); // expensive
         Bounds bounds = createQueryBounds(Math.round(index.mins()[2]),
                 Math.round(index.maxes()[2]));
         int expectedFound = countInside(bounds);
-        assertEquals(expectedFound + 1, //
-                index //
-                        .search(bounds) //
-                        .concurrency(1) //
-                        .advanced() //
-                        .withStats() //
-                        .maxRanges(1000) //
-                        .rangesBufferSize(1000) //
-                        .file(OUTPUT.getAbsolutePath()) //
-                        .flatMap(x -> x) //
-                        .count() //
-                        .blockingGet() //
-                        .intValue());
+        assertEquals(expectedFound + 1, searchAdvancedWithStats(index, bounds));
+    }
+
+    private int searchAdvancedWithStats(Index<byte[]> index, Bounds bounds) {
+        return index //
+                .search(bounds) //
+                .concurrency(1) //
+                .advanced() //
+                .withStats() //
+                .maxRanges(1000) //
+                .rangesBufferSize(1000) //
+                .file(OUTPUT.getAbsolutePath()) //
+                .flatMap(x -> x) //
+                .count() //
+                .blockingGet() //
+                .intValue();
     }
 
     @Test
@@ -657,6 +665,10 @@ public class IndexTest {
     @Test(expected = RuntimeException.class)
     public void testAdvancedWithBadUrl() throws IOException {
         Index<byte[]> index = createIndex();
+        checkAdvancedWithBadUrl(index);
+    }
+
+    private void checkAdvancedWithBadUrl(Index<byte[]> index) {
         Bounds bounds = createQueryBounds(Math.round(index.mins()[2]),
                 Math.round(index.maxes()[2]));
         // just check that at least one was found
@@ -673,6 +685,10 @@ public class IndexTest {
     @Test(expected = RuntimeException.class)
     public void testWithStatsAdvancedWithBadUrl() throws IOException {
         Index<byte[]> index = createIndex();
+        checkWithStatsAdvancedWithBadUrl(index);
+    }
+
+    private void checkWithStatsAdvancedWithBadUrl(Index<byte[]> index) {
         Bounds bounds = createQueryBounds(Math.round(index.mins()[2]),
                 Math.round(index.maxes()[2]));
         // just check that at least one was found
@@ -707,14 +723,17 @@ public class IndexTest {
         Bounds bounds = createQueryBounds(Math.round(index.mins()[2]),
                 Math.round(index.maxes()[2]));
         int expectedFound = countInside(bounds);
-        assertEquals(expectedFound, //
-                index //
-                        .search(bounds) //
-                        .concurrency(concurrency) //
-                        .file(OUTPUT) //
-                        .count() //
-                        .blockingGet() //
-                        .intValue());
+        assertEquals(expectedFound, search(index, bounds, concurrency));
+    }
+
+    private int search(Index<byte[]> index, Bounds bounds, int concurrency) {
+        return index //
+                .search(bounds) //
+                .concurrency(concurrency) //
+                .file(OUTPUT) //
+                .count() //
+                .blockingGet() //
+                .intValue();
     }
 
     @Test
@@ -752,13 +771,58 @@ public class IndexTest {
         return expectedFound;
     }
 
+    @Test
+    public void test0CreateIndexClone() throws IOException, ReflectiveOperationException {
+        int recordSize = 35;
+        int count = 256;
+        int start = 3500 * recordSize;
+        File fixture = new File(
+                "src/test/resources/2019-05-15.binary-fixes-with-mmsi.sampled.every.400");
+        File input = new File("target/clone-input");
+        Files.write(input.toPath(), Arrays.copyOfRange(Files.readAllBytes(fixture.toPath()),
+                start, start + count * recordSize));
+        Index<byte[]> index = createIndex(input);
+
+        File idx = new File("target/clone-index.idx");
+        index.write(idx);
+        Index.serializer(SERIALIZER).pointMapper(POINT_FN).read(idx);
+
+        Bounds bounds = createQueryBounds(Math.round(index.mins()[2]),
+                Math.round(index.maxes()[2]));
+        searchAdvancedWithStats(index, bounds);
+        try {
+            checkAdvancedWithBadUrl(index);
+        } catch (RuntimeException ignored) {
+        }
+        try {
+            checkWithStatsAdvancedWithBadUrl(index);
+        } catch (RuntimeException ignored) {
+        }
+        search(index, bounds, 1);
+
+        Schedulers.computation();
+        Constructor<?> constructor = Class
+                .forName("io.reactivex.internal.schedulers.SchedulerPoolFactory$ScheduledTask")
+                .getDeclaredConstructor();
+        constructor.setAccessible(true);
+        Runnable purge = (Runnable) constructor.newInstance();
+        purge.run();
+        purge.run();
+    }
+
     private static Index<byte[]> createIndex() throws IOException {
-        int bits = 10;
-        int dimensions = 3;
         File input = new File(
                 "src/test/resources/2019-05-15.binary-fixes-with-mmsi.sampled.every.400");
+        Index<byte[]> index = createIndex(input);
+        assertTrue(new File("target/created-index").exists());
+        return index;
+    }
+
+    private static Index<byte[]> createIndex(File input) throws IOException {
+        int bits = 10;
+        int dimensions = 3;
         int approximateNumIndexEntries = 100;
-        Index<byte[]> index = Index //
+        return Index //
                 .serializer(SERIALIZER) //
                 .pointMapper(POINT_FN) //
                 .input(input) //
@@ -768,9 +832,7 @@ public class IndexTest {
                 .numIndexEntries(approximateNumIndexEntries) //
                 .sortMaxFilesPerMerge(10000) //
                 .sortMaxItemsPerFile(100000) //
-                .createIndex("target/created-index");
-        assertTrue(new File("target/created-index").exists());
-        return index;
+                .createIndex("target/created-index"); // expensive
     }
 
     private void checkIndex(Index<?> index) {

@@ -948,7 +948,7 @@ public final class Index<T> {
                 .maxFilesPerMerge(sortMaxFiles) //
                 .maxItemsPerFile(sortMaxItemsPerFile) //
                 .loggerStdOut() //
-                .sort();
+                .sort(); // expensive
 
         long chunk = Math.max(1, count / numIndexEntriesApproximate);
         TreeMap<Integer, Long> indexPositions = createIndexPositions(serializer, point, output,
