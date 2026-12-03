@@ -7,7 +7,7 @@ import MorphologicalAnalysis.FsmMorphologicalAnalyzer;
 import org.junit.Before;
 import org.junit.Test;
 
-public class SimpleDeasciifierCloneTest {
+public class SimpleDeasciifierTraceCloneTest {
 
     private FsmMorphologicalAnalyzer fsm;
 

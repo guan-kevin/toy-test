@@ -10,7 +10,7 @@ import Ngram.NoSmoothing;
 import org.junit.Before;
 import org.junit.Test;
 
-public class NGramDeasciifierTraceCloneTest {
+public class TraceNGramDeasciifierCloneTest {
 
     private FsmMorphologicalAnalyzer fsm;
     private NGram<String> nGram;
