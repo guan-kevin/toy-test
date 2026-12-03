@@ -1,0 +1,24 @@
+acayip IS_ADJ IS_SD
+acıağaç CL_ISIM IS_SD
+aciz IS_ADJ IS_UD
+adabalığı CL_ISIM IS_BILEŞ IS_B_SD
+ademoğlu CL_ISIM IS_BILEŞ IS_B_UD
+adet CL_ISIM IS_SD IS_SDD
+ağıağacı CL_ISIM IS_BILEŞ IS_B_SD
+ağkurdu CL_ISIM IS_BILEŞ IS_B_SD
+ahenk CL_ISIM IS_KG IS_OA IS_SD
+bana IS_ADVERB
+ben CL_ISIM IS_OA IS_ZM
+buzdolabı CL_ISIM IS_BILEŞ IS_B_SD
+ha CL_NONE IS_CONJ IS_INTERJ
+hak CL_ISIM IS_OA IS_ST
+hakkı IS_OA
+hakkında IS_ADVERB
+kar CL_FIIL CL_ISIM F5PR
+kars IS_OA
+karşı CL_ISIM IS_ADJ IS_ADVERB IS_EX IS_POSTP
+karşıla CL_FIIL F4PW F_GUD
+karşılık CL_ISIM IS_SD
+karşılıklı IS_ADJ
+kuçu IS_DUP
+küçük IS_ADJ IS_SD
