@@ -5,13 +5,13 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>io.github.starlangsoftware</groupId>
-    <artifactId>Deasciifier</artifactId>
-    <version>1.0.25</version>
+    <artifactId>MorphologicalDisambiguation</artifactId>
+    <version>1.0.23</version>
     <packaging>jar</packaging>
 
-    <name>NlpToolkit.Deasciifier</name>
-    <description>Turkish Asciifier/Deasciifier Library</description>
-    <url>https://github.com/StarlangSoftware/TurkishDeasciifier</url>
+    <name>NlpToolkit.MorphologicalDisambiguation</name>
+    <description>Turkish Morphological Disambiguation Library</description>
+    <url>https://github.com/StarlangSoftware/TurkishMorphologicalDisambiguation</url>
 
     <organization>
         <name>io.github.starlangsoftware</name>
@@ -35,9 +35,9 @@
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/starlangsoftware/turkishdeasciifier.git</connection>
-        <developerConnection>scm:git:ssh://github.com:starlangsoftware/turkishdeasciifier.git</developerConnection>
-        <url>http://github.com/starlangsoftware/turkishdeasciifier/tree/master</url>
+        <connection>scm:git:git://github.com/starlangsoftware/turkishmorphologicaldisambiguation.git</connection>
+        <developerConnection>scm:git:ssh://github.com:starlangsoftware/turkishmorphologicaldisambiguation.git</developerConnection>
+        <url>http://github.com/starlangsoftware/turkishmorphologicaldisambiguation/tree/master</url>
     </scm>
 
     <properties>
@@ -50,7 +50,7 @@
     <dependencies>
         <dependency>
             <groupId>io.github.starlangsoftware</groupId>
-            <artifactId>MorphologicalAnalysis</artifactId>
+            <artifactId>DataCollector</artifactId>
             <version>1.0.55</version>
         </dependency>
         <dependency>
@@ -118,6 +118,47 @@
                         </goals>
                     </execution>
                 </executions>
+            </plugin>
+            <plugin>
+                <artifactId>maven-assembly-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>sentence-morphological-analyzer</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>single</goal>
+                        </goals>
+                        <configuration>
+                            <archive>
+                                <manifest>
+                                    <mainClass>Annotation.Sentence.TestSentenceMorphologicalAnalyzerFrame</mainClass>
+                                </manifest>
+                            </archive>
+                            <finalName>sentence-morphological-analyzer</finalName>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>tree-morphological-analyzer</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>single</goal>
+                        </goals>
+                        <configuration>
+                            <archive>
+                                <manifest>
+                                    <mainClass>Annotation.ParseTree.TestMorphologicalAnalyzerFrame</mainClass>
+                                </manifest>
+                            </archive>
+                            <finalName>tree-morphological-analyzer</finalName>
+                        </configuration>
+                    </execution>
+                </executions>
+                <configuration>
+                    <descriptorRefs>
+                        <descriptorRef>jar-with-dependencies</descriptorRef>
+                    </descriptorRefs>
+                    <appendAssemblyId>false</appendAssemblyId>
+                </configuration>
             </plugin>
         </plugins>
     </build>

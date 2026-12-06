@@ -1,0 +1,719 @@
+a IS_ADJ IS_INTERJ IS_OA
+ab CL_ISIM IS_KIS IS_OA
+abd IS_KIS IS_OA
+acayip IS_ADJ IS_SD
+acı CL_FIIL CL_ISIM F4PW-NO-REF IS_ADJ IS_EX
+acıağaç CL_ISIM IS_SD
+acıma CL_ISIM
+acımasız IS_ADJ
+aciz IS_ADJ IS_UD
+aç CL_FIIL F5PR IS_ADJ
+açı CL_ISIM
+açık IS_ADJ IS_ADVERB IS_SD
+açıl IS_OA
+ad CL_ISIM IS_OA IS_ST IS_STT
+ada CL_FIIL CL_ISIM F4PW-NO-REF F_GUD IS_OA
+adabalığı CL_ISIM IS_BILEŞ IS_B_SD
+ademoğlu CL_ISIM IS_BILEŞ IS_B_UD
+adet CL_ISIM IS_SD IS_SDD
+adım CL_ISIM
+ağıağacı CL_ISIM IS_BILEŞ IS_B_SD
+ağkurdu CL_ISIM IS_BILEŞ IS_B_SD
+ahenk CL_ISIM IS_KG IS_OA IS_SD
+air IS_OA
+ait IS_POSTP
+al CL_FIIL F5PW IS_ADJ
+alın CL_FIIL CL_ISIM F5PR IS_UD
+alındı CL_ISIM
+ar CL_ISIM
+ara CL_FIIL CL_ISIM F_GUD IS_ADJ
+arab IS_OA
+araba CL_ISIM
+araç CL_ISIM IS_OA IS_SD
+arap CL_ISIM IS_ADJ IS_OA IS_SD
+aras IS_OA
+arnold IS_OA
+art CL_FIIL CL_ISIM F2PL F_GIR IS_SD
+artı CL_ISIM IS_PUREADJ
+artır CL_FIIL
+artırma CL_ISIM
+artma CL_ISIM
+arz CL_ISIM
+aş CL_FIIL CL_ISIM F5PR-NO-REF F_GIR
+aşk CL_ISIM
+aşkın IS_OA IS_POSTP
+ay CL_FIIL CL_ISIM F5PR F_GIR IS_INTERJ IS_KI IS_OA
+ayır CL_FIIL F4PR F_DIR F_UD
+ayrı IS_ADJ
+ayrıntı CL_ISIM
+b IS_OA
+bach IS_OA
+bağ CL_ISIM
+bağla CL_FIIL F4PW-NO-REF F_GUD
+bağlan IS_OA
+bağlantı CL_ISIM
+baha IS_OA
+bahar CL_ISIM IS_OA
+baharat CL_ISIM
+bana IS_ADVERB
+bas CL_FIIL CL_ISIM
+bask IS_OA
+basket CL_ISIM
+basketbol CL_ISIM
+baş CL_ISIM
+başla CL_FIIL F4PW-NO-REF F_GUD
+bay CL_FIIL CL_ISIM
+bayan CL_ISIM
+be CL_NONE IS_INTERJ
+bel CL_ISIM
+bele CL_FIIL F4PW-NO-REF F_GUD
+beli IS_ADJ
+belir CL_FIIL F4PR F_DIR
+belirle CL_FIIL F4PW-NO-REF F_GUD
+belirli IS_ADJ
+bell IS_OA
+belle CL_FIIL F4PW F_GUD
+ben CL_ISIM IS_OA IS_ZM
+benimse CL_FIIL F4PW F_GUD
+bil CL_FIIL F5PL-NO-REF
+bile CL_FIIL F4PW F_GUD IS_ADVERB
+bir IS_ADJ IS_ADVERB IS_DET IS_SAYI
+birçoğu IS_ZM
+birçok IS_DET IS_SD
+biri IS_ZM
+birinci IS_ADJ IS_ORD
+birkaç IS_DET
+birli CL_ISIM
+birlik CL_ISIM IS_SD
+birlikte IS_ADVERB IS_POSTP
+biz CL_ISIM IS_ZM
+bo IS_OA
+bor CL_ISIM IS_ADJ IS_OA
+borsa CL_ISIM IS_OA
+borsacı CL_ISIM
+bu IS_DET IS_ZM
+bul CL_FIIL F5PW
+bula CL_FIIL F4PW F_GUD
+bulan CL_FIIL F5PR-NO-REF
+bulandır CL_FIIL
+bun CL_FIIL F5PR-NO-REF
+buna CL_FIIL F4PW F_GUD
+buz CL_ISIM
+buzdolabı CL_ISIM IS_BILEŞ IS_B_SD
+büyü CL_FIIL CL_ISIM F4PW
+büyük IS_ADJ IS_SD
+civa CL_ISIM
+civar CL_ISIM
+cnn IS_OA
+conner IS_OA
+corp IS_OA
+corp. IS_OA IS_UU
+cuma CL_ISIM IS_OA
+çaba CL_ISIM IS_OA
+çal CL_FIIL CL_ISIM F5PL-NO-REF F_GIR IS_OA
+çalar CL_FIIL CL_ISIM
+çalı CL_ISIM
+çevir CL_FIIL F4PR-NO-REF F_DIR F_UD
+çevre CL_ISIM
+çevresel IS_ADJ
+çeyrek CL_ISIM IS_SD
+çeyrekle CL_FIIL F4PW F_GUD
+çık CL_FIIL F1P1 F_DIR F_GIR
+çıkma CL_ISIM IS_ADJ
+çıkmaz CL_ISIM IS_PUREADJ
+çiz CL_FIIL F5PR
+çizgi CL_ISIM
+çok IS_ADJ IS_ADVERB IS_DET IS_POSTP IS_SD
+çoktan IS_ADVERB
+çök CL_FIIL F2PL
+çöküş CL_ISIM
+d CL_ISIM
+da CL_NONE IS_CONJ
+daha IS_ADVERB
+danış CL_FIIL CL_ISIM F5PR IS_OA
+danışma CL_ISIM
+danışman CL_ISIM IS_OA
+dav CL_ISIM
+davi IS_OA
+davis IS_OA
+de CL_FIIL F5PW-S F_GUD F_GUDO IS_CONJ IS_OA
+def CL_ISIM
+defter CL_ISIM
+değ CL_FIIL F5PR
+değer CL_ISIM IS_OA
+değerle CL_FIIL F5PR-NO-REF F_GUD
+değerlen CL_FIIL
+değerlendir CL_FIIL
+değerli IS_ADJ
+değil IS_ADJ IS_CONJ
+değiş CL_FIIL F5PR IS_DUP
+değişik IS_ADJ IS_SD
+değişiklik CL_ISIM IS_SD
+değişme CL_ISIM
+detay CL_ISIM
+dev CL_ISIM IS_ADJ
+deva CL_ISIM IS_OA
+devam CL_ISIM
+dil CL_FIIL CL_ISIM F5PL
+dile CL_FIIL F4PW F_GUD
+din CL_FIIL CL_ISIM F5PR-NO-REF
+dinle CL_FIIL F4PW-NO-REF F_GUD
+dinleyici CL_ISIM
+diş CL_ISIM
+dişçi CL_ISIM
+dişçilik CL_ISIM IS_SD
+dişe CL_FIIL F_GUD
+diya CL_ISIM
+diyalog CL_ISIM IS_SD
+diye IS_POSTP OPTATIVE
+diz CL_FIIL CL_ISIM F5PR-NO-REF
+dizi CL_ISIM
+dizin CL_ISIM
+do CL_ISIM
+dost CL_ISIM IS_ADJ IS_OA
+dow IS_OA
+dön CL_FIIL F5PR
+döne IS_OA
+dönem CL_ISIM
+dört IS_SAYI IS_SD
+du IS_OA
+dur CL_FIIL F5PR
+dura IS_OA
+durak CL_ISIM IS_OA IS_SD
+duraksa CL_FIIL F4PW F_GUD
+duraksama CL_ISIM
+duru IS_ADJ IS_OA
+duruş CL_ISIM
+duruşma CL_ISIM
+duvar CL_ISIM
+duvarlı IS_ADJ
+duy CL_FIIL CL_ISIM F2P1 F_DIR F_GIR
+duygu CL_ISIM IS_OA
+dü CL_ISIM
+dün CL_ISIM IS_KU
+dünya CL_ISIM IS_OA
+düş CL_FIIL CL_ISIM F2P1 F_DIR F_GIR
+düşme CL_ISIM
+düşün CL_FIIL CL_ISIM F5PR-NO-REF IS_OA
+düşünme CL_ISIM
+düz CL_FIIL F5PR IS_ADJ
+düze CL_FIIL CL_ISIM F4PW-NO-REF F_GUD
+düzen CL_ISIM
+düzenle CL_FIIL F4PW-NO-REF F_GUD
+düzenleme CL_ISIM
+e IS_INTERJ
+ede CL_ISIM IS_OA
+eder CL_ISIM
+edi CL_ISIM
+ek CL_FIIL CL_ISIM F5PR-NO-REF IS_PUREADJ
+ekle CL_FIIL F4PW-NO-REF F_GUD
+el CL_ISIM IS_OA
+ele CL_FIIL F4PW F_GUD
+eleştir CL_FIIL F4PR F_DIR
+eli IS_OA
+elian IS_OA
+elianti IS_OA
+elle CL_FIIL F4PW F_GUD IS_OA
+em CL_FIIL CL_ISIM F5PR-NO-REF F_DIR F_GIR
+emek CL_ISIM IS_OA IS_SD
+emekle CL_FIIL F4PW F_GUD
+emekli CL_ISIM IS_ADJ
+emeklilik CL_ISIM IS_SD
+en CL_ISIM IS_ADVERB
+endeks CL_ISIM
+endeksle CL_FIIL F4PW F_GUD
+endişe CL_ISIM
+ene CL_FIIL F4PW F_GUD
+engel CL_ISIM
+engelle CL_FIIL F4PW F_GUD
+engellen CL_FIIL
+et CL_FIIL CL_ISIM F5PR-NO-REF F_GIR F_SD
+ev CL_ISIM
+evci CL_ISIM
+evcil IS_ADJ IS_OA
+evcilleş CL_FIIL
+eviç CL_ISIM IS_SD IS_UD
+fa CL_ISIM
+faal IS_ADJ IS_UU
+faaliyet CL_ISIM
+fak CL_ISIM
+fakat CL_NONE IS_CONJ
+far CL_ISIM
+fark CL_ISIM
+farklı IS_ADJ
+fatura CL_ISIM
+fi CL_NONE
+fide CL_ISIM IS_OA
+fidel IS_OA
+fidele CL_FIIL F4PW F_GUD
+fidelity IS_OA
+fil CL_ISIM
+fildişi CL_ISIM IS_BILEŞ
+firma CL_ISIM
+fiyat CL_ISIM
+fiyatla CL_FIIL
+fon CL_ISIM
+fr CL_ISIM
+fran IS_OA
+frank CL_ISIM IS_KG IS_OA IS_SD
+g CL_ISIM
+gaz CL_ISIM
+gece CL_ISIM
+geç CL_FIIL F2P1 F_DIR F_GIR IS_ADJ IS_ADVERB
+geçe CL_ISIM
+geçen IS_ADJ
+gel CL_FIIL F5PL F_DIR
+gele CL_ISIM
+gelecek CL_ISIM IS_SD
+gelen IS_ADJ
+ger CL_FIIL F5PR
+gerçek CL_ISIM IS_ADJ IS_OA IS_SD
+gerçekte IS_ADVERB
+gerçekten IS_ADVERB
+getir CL_FIIL F4PR F_DIR
+getiri CL_ISIM
+gön CL_ISIM
+gönder CL_FIIL CL_ISIM F4PR F_DIR IS_OA
+gör CL_FIIL F5PR
+göre IS_POSTP
+görme CL_ISIM
+görü CL_ISIM
+görün CL_FIIL F5PR
+görünme CL_ISIM
+görünüş CL_ISIM
+göster CL_FIIL F4PR-NO-REF F_DIR
+gösteri CL_ISIM
+gösterici CL_ISIM
+göz CL_ISIM
+gözbebeği CL_ISIM IS_BILEŞ IS_B_SD
+göze CL_FIIL CL_ISIM F4PW-NO-REF F_GUD IS_OA
+gözük CL_FIIL F5PR
+gün CL_ISIM IS_KU IS_OA
+günü CL_ISIM
+ha CL_NONE IS_CONJ IS_INTERJ
+haa IS_INTERJ
+haag IS_OA
+hab CL_ISIM
+haber CL_ISIM
+hac CL_ISIM IS_ST
+hacim CL_ISIM IS_UD
+han CL_ISIM IS_OA
+hantal IS_ADJ
+har CL_ISIM
+hare CL_ISIM IS_OA
+hareke CL_ISIM
+hareket CL_ISIM
+hareketsiz IS_ADJ
+hat CL_ISIM IS_ST
+hata CL_ISIM
+hatır CL_ISIM IS_OA
+hatırla CL_FIIL F4PW F_GUD
+hatırlı IS_ADJ
+hatta IS_ADVERB IS_CONJ
+hav CL_ISIM
+hava CL_ISIM IS_OA
+havayolu CL_ISIM IS_BILEŞ
+hay IS_INTERJ IS_OA
+hayır CL_ISIM IS_ADJ
+haz CL_ISIM IS_ST
+hazır IS_ADJ
+he CL_ISIM IS_ADJ IS_INTERJ
+hep IS_ADVERB IS_ZM
+hepsi IS_ZM
+her IS_DET
+hes IS_KIS IS_OA
+hesap CL_ISIM IS_SD
+hız CL_ISIM
+hızlı IS_OA
+hızlıca IS_ADVERB
+his CL_ISIM IS_ST
+hisse CL_ISIM
+hu CL_ISIM IS_INTERJ
+hut IS_OA
+hutton IS_OA
+ı IS_SAYI
+ınc IS_OA IS_UU
+ınc. IS_OA IS_UU
+ıv IS_SAYI
+ıvır IS_DUP
+i F_GIR PASSIVE-HN
+iç CL_FIIL CL_ISIM F2P1-NO-REF F_DIR IS_ADJ
+için IS_POSTP
+ide CL_ISIM
+idea CL_ISIM
+ideal CL_ISIM IS_PUREADJ IS_UU
+in CL_FIIL CL_ISIM F5PR
+inan CL_FIIL CL_ISIM F5PR IS_OA
+inanma CL_ISIM
+ingiliz CL_ISIM IS_ADJ IS_OA
+insan CL_ISIM
+insanoğlu CL_ISIM IS_BILEŞ IS_B_UD
+ip CL_ISIM
+ipucu CL_ISIM IS_BILEŞ IS_B_SD
+iş CL_ISIM
+işbirliği CL_ISIM IS_BILEŞ IS_B_SD
+işe CL_FIIL F4PW F_GUD
+işle CL_FIIL F4PW F_GUD
+işlem CL_ISIM
+işlet CL_FIIL
+işletme CL_ISIM
+işte IS_INTERJ
+iyi IS_ADJ
+iz CL_ISIM
+izle CL_FIIL F4PW-NO-REF F_GUD
+japon CL_ISIM IS_ADJ
+je CL_ISIM
+jersey IS_OA
+jon IS_OA
+jones IS_OA
+kadar IS_POSTP
+kaf IS_OA
+kafa CL_ISIM
+kal CL_FIIL F5PL-NO-REF
+kalın IS_ADJ
+kan CL_FIIL CL_ISIM F5PR
+kana CL_FIIL CL_ISIM F4PW F_GUD
+kanun CL_ISIM IS_OA
+kap CL_FIIL CL_ISIM F5PR IS_SD IS_SDD
+kapa CL_FIIL F4PW F_GUD
+kapan CL_FIIL F5PR
+kar CL_FIIL CL_ISIM F5PR
+kâr CL_ISIM
+kara CL_FIIL CL_ISIM IS_ADJ IS_EX IS_OA
+karma CL_ISIM
+karmaş CL_FIIL
+karmaşık IS_ADJ IS_SD
+karşı CL_ISIM IS_ADJ IS_ADVERB IS_EX IS_POSTP
+kat CL_FIIL CL_ISIM F5PR F_GIR
+kay CL_FIIL CL_ISIM F5PR-NO-REF IS_OA IS_ST
+kaybet CL_FIIL F5PR F_SD
+kayı CL_ISIM IS_OA
+kayıp CL_ISIM IS_ADJ IS_SD IS_UD
+kayıt CL_FIIL CL_ISIM F5PR IS_OA IS_SD IS_UD
+kaz CL_FIIL CL_ISIM F5PR
+kaza CL_ISIM IS_OA
+kazan CL_FIIL CL_ISIM F5PR IS_OA
+ken IS_OA
+kendi IS_ZM
+ker CL_ISIM
+kere CL_ISIM
+kes CL_FIIL CL_ISIM F5PR F_GIR
+kesi CL_ISIM
+kesin IS_ADJ IS_ADVERB
+kesinlik CL_ISIM IS_SD
+kesinlikle IS_ADVERB
+kez CL_ISIM
+kın CL_ISIM
+kına CL_FIIL CL_ISIM F4PW F_GUD
+ki CL_NONE IS_CONJ
+kim IS_OA IS_ZM
+kimi IS_DET IS_ZM
+kom CL_ISIM
+komi CL_ISIM
+komisyon CL_ISIM
+komite CL_ISIM
+kon CL_FIIL F5PR F_GIR
+konu CL_ISIM
+köy CL_ISIM
+köylü CL_ISIM IS_ADJ
+kr CL_ISIM
+kredi CL_ISIM
+kul CL_ISIM
+kullan CL_FIIL F5PR
+kur CL_FIIL CL_ISIM F5PR-NO-REF F_GIR
+kuru CL_FIIL F4PW-NO-REF IS_ADJ
+kurum CL_ISIM
+la CL_ISIM
+lan IS_INTERJ
+lane IS_OA
+le CL_ISIM
+leh CL_ISIM IS_OA
+lehman IS_OA
+lük CL_ISIM IS_SD
+lüks CL_ISIM IS_ADJ
+me CL_ISIM
+met CL_ISIM IS_SD IS_ST
+meta CL_ISIM IS_SI
+metal CL_ISIM IS_PUREADJ IS_UU
+mi CL_ISIM IS_QUES
+mil CL_ISIM
+milyar IS_SAYI
+milyon IS_SAYI
+ming IS_OA
+mor IS_ADJ
+mu IS_QUES
+muhakeme CL_ISIM
+mü IS_QUES
+mükemmel IS_ADJ
+müşteri CL_ISIM IS_OA
+müşteriler CL_ISIM
+n CL_ISIM
+na CL_ISIM
+naz CL_ISIM IS_OA
+nazi CL_ISIM IS_OA
+nazik IS_ADJ IS_OA IS_SD
+ne IS_ADVERB IS_CONJ IS_PUREADJ IS_ZM
+neden CL_ISIM IS_ADVERB
+nere IS_ZM
+nerede IS_ADVERB
+neredeyse IS_ADVERB
+new IS_OA
+nihayet CL_ISIM IS_ADVERB IS_OA
+no CL_ISIM
+nokta CL_ISIM
+o IS_DET IS_ZM
+ol CL_FIIL F5PL-NO-REF
+olabil CL_FIIL
+olabilir IS_ADJ
+olacak IS_ADJ
+oldu IS_ADJ
+oldukça IS_ADVERB
+on IS_SAYI
+ona CL_FIIL F4PW F_GUD IS_OA
+onlar IS_ZM
+ora CL_ISIM
+oran CL_ISIM IS_OA
+ot CL_ISIM
+oto CL_ISIM
+otomobil CL_ISIM
+oy CL_FIIL CL_ISIM F5PR-NO-REF
+oyun CL_ISIM
+oyuncu CL_ISIM
+öd CL_ISIM
+öde CL_FIIL F4PW-NO-REF F_GUD
+öğret CL_FIIL F5PR
+öl CL_FIIL F5PL-NO-REF
+ölü CL_ISIM IS_PUREADJ
+ölüm CL_ISIM
+ön CL_ISIM IS_ADJ
+önce CL_ISIM IS_ADVERB IS_KI IS_POSTP
+önem CL_ISIM
+önemli IS_ADJ IS_OA
+öner CL_FIIL F4PR F_DIR IS_OA
+painewebber IS_OA
+par CL_ISIM IS_OA
+parça CL_ISIM
+parçala CL_FIIL F4PW F_GUD
+parçalan CL_FIIL
+paz IS_OA
+pazar CL_ISIM IS_OA
+pazartesi CL_ISIM IS_OA
+pek IS_ADVERB
+pekala IS_ADVERB
+peri CL_ISIM IS_OA
+pet CL_ISIM
+petr IS_OA
+petrol CL_ISIM IS_OA IS_UU
+pil CL_ISIM
+pilot CL_ISIM
+piyasa CL_ISIM
+plan CL_ISIM
+planla CL_FIIL F4PW-NO-REF F_GUD
+pol IS_OA
+polo CL_ISIM
+polonya IS_OA
+puan CL_ISIM
+quantum IS_OA
+rağmen IS_POSTP
+rahat CL_ISIM IS_ADJ IS_EX
+re CL_ISIM
+reklam CL_ISIM
+reklamcı CL_ISIM
+reklamcılık CL_ISIM IS_SD
+rekor CL_ISIM
+richard IS_OA
+saat CL_ISIM IS_UU
+saba CL_ISIM IS_OA
+sabah CL_ISIM IS_OA
+sabaha IS_ADVERB
+sal CL_FIIL CL_ISIM F5PL
+salı CL_ISIM
+salla CL_FIIL F4PW F_GUD
+san CL_FIIL CL_ISIM F5PR IS_OA
+sana IS_ADVERB IS_OA
+sanat CL_ISIM IS_OA
+sanay IS_OA
+sanayi CL_ISIM IS_SI
+sar CL_FIIL F5PR-NO-REF
+sars CL_FIIL F5PR
+sarsıl CL_FIIL
+sat CL_FIIL F5PR F_GIR
+satı CL_ISIM IS_OA
+satıl CL_FIIL
+satış CL_ISIM
+sav CL_FIIL CL_ISIM F5PR IS_OA
+sava CL_ISIM IS_OA
+savaş CL_FIIL CL_ISIM F5PR IS_OA
+say CL_FIIL F5PR-NO-REF IS_OA
+saya CL_ISIM IS_OA
+sayacı CL_ISIM
+sayaç CL_ISIM IS_SD
+saye CL_ISIM IS_OA
+sayesinde IS_ADVERB
+sec IS_OA
+sen IS_ZM
+sena CL_ISIM IS_OA
+senato CL_ISIM
+sene CL_ISIM IS_KI
+senet CL_ISIM IS_SD
+sent CL_ISIM
+shearson IS_OA
+sı CL_FIIL F5PR-NO-REF F_GIR
+sıcak IS_ADJ IS_SD
+sın CL_FIIL F5PR F_GIR
+sına CL_FIIL F4PW F_GUD
+sınıf CL_ISIM
+si CL_ISIM
+siz IS_ZM
+son CL_ISIM IS_ADJ
+sonra CL_ISIM IS_ADVERB IS_KI IS_POSTP
+sonraki IS_ADJ
+sonuç CL_ISIM IS_OA IS_SD
+sonunda IS_ADVERB
+st IS_OA
+stoltzman IS_OA
+su CL_ISIM IS_OA IS_SU
+suç CL_ISIM
+suçla CL_FIIL F4PW F_GUD
+suçlama CL_ISIM
+sun CL_FIIL F5PR F_GIR IS_OA
+suna CL_ISIM IS_OA
+sunar IS_OA
+sür CL_FIIL F5PR
+sürdür CL_FIIL F5PR-NO-REF
+sürdürme CL_ISIM
+süre CL_ISIM
+şey CL_ISIM
+şiddet CL_ISIM
+şiddetle IS_ADVERB
+şimdi IS_ADVERB
+şir IS_OA
+şirk CL_ISIM IS_SD
+şirket CL_ISIM
+şöyle IS_ADVERB
+şu IS_DET IS_ZM
+şubat CL_ISIM IS_OA
+ta IS_ADVERB
+taci IS_OA
+tacir CL_ISIM IS_OA
+taç CL_ISIM IS_SD
+tahmin CL_ISIM
+tar CL_ISIM
+tara CL_FIIL F6P1 F_GUD IS_OA
+taraf CL_ISIM
+tarafından IS_ADVERB
+tarih CL_ISIM
+tarihi IS_ADJ
+tav CL_ISIM
+tavuk CL_ISIM IS_SD
+te CL_ISIM IS_INTERJ
+tek IS_ADJ
+tekrar CL_ISIM IS_ADVERB
+tel CL_ISIM
+tele IS_OA
+televizyon CL_ISIM
+tem IS_OA
+temiz IS_ADJ IS_OA
+temizle CL_FIIL F6P1 F_GUD
+temizleme CL_ISIM
+tıp CL_ISIM IS_SD IS_ST
+ti CL_ISIM
+ticaret CL_ISIM
+top CL_ISIM
+topa IS_OA
+topar IS_DUP
+toparla CL_FIIL F4PW F_GUD
+toparlan CL_FIIL F5PR
+topla CL_FIIL CL_ISIM F4PW F_GUD
+toplu IS_ADJ
+tremdine IS_OA
+tu IS_INTERJ
+tut CL_FIIL F5PR IS_OA
+tutu CL_ISIM IS_OA
+tutuk IS_ADJ IS_OA IS_SD
+tutukla CL_FIIL F4PW F_GUD
+uy CL_FIIL F5PR
+uygu IS_OA
+uygun IS_ADJ IS_OA
+ücret CL_ISIM
+üç IS_SAYI
+üçüncü IS_ADJ IS_ORD
+ün CL_ISIM IS_OA
+üniversite CL_ISIM
+üre CL_FIIL CL_ISIM F4PW F_GUD
+üret CL_FIIL
+üretici CL_ISIM
+üz CL_FIIL F5PR
+üzer IS_OA
+üzere IS_POSTP
+v IS_SAYI
+vade CL_ISIM
+vadeli IS_ADJ
+vak CL_NONE
+vakit CL_ISIM IS_UD
+vaktinde IS_ADVERB
+var CL_FIIL F5PR IS_ADJ
+ve IS_CONJ
+veya IS_CONJ
+vı CL_ISIM IS_ADJ IS_SAYI
+y CL_ISIM
+ya CL_NONE IS_CONJ IS_INTERJ
+yak CL_FIIL F5PR
+yaklaş CL_FIIL F5PR
+yaklaşık IS_ADJ IS_SD
+yaklaşım CL_ISIM
+yap CL_FIIL F5PR F_GIR
+yapma CL_ISIM IS_ADJ
+yar CL_FIIL CL_ISIM F5PR IS_UU IS_UUU
+yara CL_FIIL CL_ISIM F4PW F_GUD IS_OA
+yarama CL_FIIL
+yas CL_FIIL CL_ISIM F5PR
+yasa CL_FIIL CL_ISIM F4PW-NO-REF F_GUD IS_OA
+yay CL_FIIL CL_ISIM F5PR-NO-REF IS_OA
+yayım CL_ISIM
+yayımla CL_FIIL F4PW F_GUD
+yayımlan CL_FIIL
+yaz CL_FIIL CL_ISIM F5PR-NO-REF
+yazan IS_OA
+ye CL_FIIL F5PW-NO-REF F_GUD F_GUDO
+yed CL_FIIL
+yedi IS_SAYI
+yen CL_FIIL CL_ISIM F5PR F_GIR IS_OA
+yeni IS_ADJ
+yeniden IS_ADVERB
+yer CL_FIIL CL_ISIM F5PR-NO-REF
+yeral CL_FIIL F5PR
+yeraltı CL_ISIM IS_BILEŞ
+yığ CL_FIIL F5PR-NO-REF
+yığıl CL_FIIL
+yığılı IS_ADJ
+yıl CL_FIIL CL_ISIM F5PL-NO-REF IS_KI
+yo IS_INTERJ
+yol CL_FIIL CL_ISIM F5PL
+yolla CL_FIIL F4PW-NO-REF F_GUD
+yor CL_FIIL F5PR
+york IS_OA
+yön CL_ISIM
+yönlen CL_FIIL F5PR
+yönlendir CL_FIIL
+yu CL_FIIL
+yum CL_FIIL F5PR
+yumuş IS_OA
+yumuşa CL_FIIL F4PW F_GUD
+yumuşak IS_ADJ IS_SD
+yük CL_ISIM
+yüksek IS_ADJ IS_SD
+yüksel CL_FIIL F4PL F_DIR IS_OA
+zam CL_ISIM IS_ST
+zaman CL_ISIM IS_KI IS_OA
+zayıf IS_ADJ
+zen CL_ISIM
+zengin IS_ADJ IS_OA
+zenginle CL_FIIL F_GUD
+zenginleş CL_FIIL
+zenginleştir CL_FIIL
+zıvır IS_DUP
+zincir CL_ISIM
+zincirle CL_FIIL F4PW F_GUD
+zor IS_ADJ
+zorun CL_ISIM
