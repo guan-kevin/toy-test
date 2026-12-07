@@ -118,7 +118,8 @@ public class LevenshteinAutomatonTest {
     }
 
     @Test
-    public void intersectionLanguage1TestClone() throws DictionaryBuilderException {
-        generateAndCheckPermutations(MIN_LENGTH, 7, 12, 3, 1, false);
+    public void intersectionLanguage2TestClone() throws DictionaryBuilderException {
+        d_rng.setSeed(5);
+        generateAndCheckPermutations(MIN_LENGTH, 7, 12, 4, 2, false);
     }
 }
