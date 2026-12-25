@@ -104,7 +104,7 @@ public class TrainTest {
     }
 
     @Test
-    public void trainEnglishClone() throws IOException {
+    public void trainEnglishTraceClone() throws IOException {
         File tmpLemFile = File.createTempFile("lemmagen", ".lem");
         try {
             InputStream in = TrainTest.class.getResourceAsStream("/wfl-me-en-reduced.tbl");
